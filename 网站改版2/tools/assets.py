@@ -20,7 +20,7 @@ import shutil
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from siteconf import DATA, FILES, OUT, SRC, ZONES, group_by_zone, scan_content  # noqa: E402
+from siteconf import DATA, FILES, OUT, PAGES, SRC, ZONES, group_by_zone, scan_content  # noqa: E402
 from pinyin_util import HAS_PINYIN, to_full, to_initials, write_pinyin_table  # noqa: E402
 from githistory import get_updated_dates  # noqa: E402
 
@@ -316,19 +316,42 @@ def build_search_stats():
 # ==========================================================
 # 4b. site-stats.json —— 首页「站点内容」的真实数字
 # ==========================================================
-def build_site_stats(items, attachments):
+def count_content_pages(sub_count, notice_count=0):
+    """
+    数内容页面的总数。
+
+    构成：
+      · 子板块详情页   —— 每个 md 一个
+      · 专区总览页     —— 每个专区一个
+      · 通知详情页     —— data/notices.json 里每条通知一个
+      · 搜索结果页     —— 1 个
+
+    注：assets.py 在 notices.py 之前跑（notices.py 依赖 assets.py 生成的
+    data/notices.json），所以此时通知页**还没生成**，
+    直接扫 pages/ 目录会少数几个。这里按公式算，不用扫目录 ——
+    这样无论构建顺序怎么变，数字都是对的。
+    """
+    zone_count = len(ZONES)
+    return sub_count + zone_count + notice_count + 1
+
+
+def build_site_stats(items, attachments, notice_count=0):
     """
     首页展示的四个数字，全部是**站内实际有多少**，不是编的。
 
     files   可下载资料数（附件个数）
-    pages   流程页面数（子板块 + 专区总览）
+    pages   内容页面数（子板块 + 专区总览 + 通知页 + 搜索页）
     zones   事务专区数（首页卡片区那 8 个，不含「关于与联系」）
     faq     常见问题数（data/faq.json 里的条数）
 
     访问量不放这儿 —— 那个要看 Google Analytics，
     站内算不出来，与其写个假数字不如不写。
+
+    注：pages 要跟 pages/ 目录里真实的 .html 数量对上。
+    以前只数了「子板块 + 专区总览」，漏掉了 3 个通知页和搜索页，
+    首页显示的数字就比实际少 4 —— 现在按实际文件数算。
     """
-    pages = len(items) + len(ZONES)
+    pages = count_content_pages(len(items), notice_count)
 
     # 首页卡片区只有 8 个专区，「关于与联系」不在里面，
     # 所以这里按首页口径来数，别显示成 9。
@@ -404,8 +427,19 @@ def main():
 
     write_json(os.path.join(DATA, "search-stats.json"), build_search_stats())
 
+    # 通知条数（data/notices.json 是手写源文件，每条对应一个通知详情页）
+    notice_count = 0
+    notices_path = os.path.join(DATA, "notices.json")
+    if os.path.exists(notices_path):
+        try:
+            with io.open(notices_path, "r", encoding="utf-8") as f:
+                notice_count = len(json.load(f))
+        except Exception:
+            notice_count = 0
+
     # 站点内容统计（都是真实数字，不是编的）
-    write_json(os.path.join(DATA, "site-stats.json"), build_site_stats(items, attachments))
+    write_json(os.path.join(DATA, "site-stats.json"),
+               build_site_stats(items, attachments, notice_count))
 
     print("\n完成。专区=%d  子板块=%d  搜索索引=%d  附件=%d"
           % (len(categories),
