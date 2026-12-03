@@ -3,7 +3,7 @@
     "title": "新生专区",
     "category": "专区总览",
     "url": "pages/freshman.html",
-    "desc": "报到、迎新、党团转接、入学教育、培养方案与导师双选",
+    "desc": "报到、迎新、党团转接、入学教育、培养方案、导师双选、实验室安全",
     "keywords": [
       "新生专区",
       "从报到到上课"
@@ -15,7 +15,7 @@
     "title": "在校学习专区",
     "category": "专区总览",
     "url": "pages/study.html",
-    "desc": "请假与考勤、选课退课、考试与成绩、学籍异动、毕业设计、学术资源",
+    "desc": "请假与考勤、选课退课、考试与成绩、学籍异动、毕业设计、学术资源、专利软著、一站式申请",
     "keywords": [
       "在校学习专区",
       "请假、选课与成绩"
@@ -27,7 +27,7 @@
     "title": "奖助专区",
     "category": "专区总览",
     "url": "pages/aid.html",
-    "desc": "奖学金、助学金与助学贷款、困难认定、三助一辅岗位",
+    "desc": "奖学金、助学贷款、国家助学金、困难认定、三助一辅岗位",
     "keywords": [
       "奖助专区",
       "奖学金与助学金"
@@ -65,7 +65,7 @@
     "title": "实习就业与毕业专区",
     "category": "专区总览",
     "url": "pages/career.html",
-    "desc": "实习与外出报备、实习证明、三方协议、升学出国、毕业与离校",
+    "desc": "实习与外出报备、三方协议、升学出国、毕业与离校",
     "keywords": [
       "实习就业与毕业专区",
       "实习就业",
@@ -191,30 +191,38 @@
     "title": "实验室安全考试",
     "category": "新生专区",
     "url": "pages/freshman-safety.html",
-    "desc": "实验室安全准入考试的入口与流程",
+    "desc": "实验室安全准入考试的参加范围、学习平台、考试时间与准入要求",
     "keywords": [
+      "实验室安全",
+      "准入考试",
+      "新生",
+      "安全智管家",
+      "实验室安全管理信息平台",
       "实验室安全考试"
     ],
-    "pinyin": "shiyanshianquankaoshi",
-    "initials": "sysaqks"
+    "pinyin": "shiyanshianquankaoshi shiyanshianquan zhunrukaoshi xinsheng anquanzhiguanjia shiyanshianquanguanlixinxipingtai",
+    "initials": "sysaqks sysaq zrks xs aqzgj sysaqglxxpt"
   },
   {
     "title": "请假与考勤",
     "category": "在校学习专区",
     "url": "pages/study-leave.html",
-    "desc": "线下请假条与线上出省报备两条线、天数与审批级别",
+    "desc": "线下请假条、线上全日制学生请假与出省报备，天数与审批级别",
     "keywords": [
       "请假",
       "考勤",
       "病假",
       "事假",
+      "线上请假",
+      "智慧学工",
+      "全日制学生请假",
       "外出报备",
       "出省",
       "销假",
       "请假与考勤"
     ],
-    "pinyin": "qingjiayukaoqin qingjia kaoqin bingjia shijia waichubaobei chusheng xiaojia",
-    "initials": "qjykq qj kq bj sj wcbb cs xj"
+    "pinyin": "qingjiayukaoqin qingjia kaoqin bingjia shijia xianshangqingjia zhihuixuegong quanrizhixueshengqingjia waichubaobei chusheng xiaojia",
+    "initials": "qjykq qj kq bj sj xsqj zhxg qrzxsqj wcbb cs xj"
   },
   {
     "title": "选课与退课",
@@ -335,32 +343,35 @@
     "initials": "jxjsq jxj xyjxj gj px"
   },
   {
-    "title": "助学金与助学贷款",
+    "title": "助学贷款",
     "category": "奖助专区",
     "url": "pages/aid-loan.html",
-    "desc": "国家助学金与生源地信用助学贷款",
+    "desc": "生源地信用助学贷款的回执提交与缴费差额处理",
     "keywords": [
-      "助学金",
       "助学贷款",
       "生源地",
-      "助学金与助学贷款"
+      "贷款回执",
+      "学宿费",
+      "助学贷款"
     ],
-    "pinyin": "zhuxuejinyuzhuxuedaikuan zhuxuejin zhuxuedaikuan shengyuandi",
-    "initials": "zxjyzxdk zxj zxdk syd"
+    "pinyin": "zhuxuedaikuan shengyuandi daikuanhuizhi xuesufei",
+    "initials": "zxdk syd dkhz xsf"
   },
   {
-    "title": "家庭经济困难认定",
+    "title": "国家助学金",
     "category": "奖助专区",
-    "url": "pages/aid-hardship.html",
-    "desc": "四项佐证材料与提交要求",
+    "url": "pages/aid-grant.html",
+    "desc": "国家助学金申请条件、四项佐证材料与提交要求",
     "keywords": [
-      "困难认定",
-      "经济困难",
+      "国家助学金",
+      "助学金",
       "佐证材料",
-      "家庭经济困难认定"
+      "个税",
+      "社保",
+      "国家助学金"
     ],
-    "pinyin": "jiatingjingjikunnanrending kunnanrending jingjikunnan zuozhengcailiao",
-    "initials": "jtjjknrd knrd jjkn zzcl"
+    "pinyin": "guojiazhuxuejin zhuxuejin zuozhengcailiao geshui shebao",
+    "initials": "gjzxj zxj zzcl gs sb"
   },
   {
     "title": "三助一辅岗位",
@@ -376,6 +387,23 @@
     ],
     "pinyin": "sanzhuyifugangwei sanzhu zhuyan zhujiao zhuguan",
     "initials": "szyfgw sz zy zj zg"
+  },
+  {
+    "title": "家庭经济困难认定",
+    "category": "奖助专区",
+    "url": "pages/aid-hardship.html",
+    "desc": "2026-2027 学年秋季学期家庭经济困难学生认定：对象、材料、线上申报与纸质表提交",
+    "keywords": [
+      "家庭经济困难认定",
+      "困难认定",
+      "困难生",
+      "认定申请表",
+      "智慧学工",
+      "行政楼312a",
+      "家庭经济困难认定"
+    ],
+    "pinyin": "jiatingjingjikunnanrending kunnanrending kunnansheng rendingshenqingbiao zhihuixuegong xingzhenglou",
+    "initials": "jtjjknrd knrd kns rdsqb zhxg xzl"
   },
   {
     "title": "党组织关系转接",
@@ -439,18 +467,20 @@
     "title": "宿舍报修与退宿",
     "category": "生活与证件专区",
     "url": "pages/life-dorm.html",
-    "desc": "水电报修、退宿与校外住宿",
+    "desc": "水电报修、住宿调宿、退宿、校外住宿与住宿费退费",
     "keywords": [
       "宿舍报修",
       "退宿",
       "报修",
       "校外住宿",
+      "调宿",
+      "住宿费退费",
       "宿舍",
       "水电",
       "宿舍报修与退宿"
     ],
-    "pinyin": "sushebaoxiuyutuisu sushebaoxiu tuisu baoxiu xiaowaizhusu sushe shuidian",
-    "initials": "ssbxyts ssbx ts bx xwzs ss sd"
+    "pinyin": "sushebaoxiuyutuisu sushebaoxiu tuisu baoxiu xiaowaizhusu diaosu zhusufeituifei sushe shuidian",
+    "initials": "ssbxyts ssbx ts bx xwzs ds zsftf ss sd"
   },
   {
     "title": "一卡通补办",
@@ -502,29 +532,35 @@
     "title": "心理咨询与医保",
     "category": "生活与证件专区",
     "url": "pages/life-medical.html",
-    "desc": "医保参保与心理咨询预约",
+    "desc": "医保参保与心理咨询线上预约",
     "keywords": [
       "心理咨询",
       "医保",
       "参保",
+      "朗心系统",
+      "预约",
       "心理咨询与医保"
     ],
-    "pinyin": "xinlizixunyuyibao xinlizixun yibao canbao",
-    "initials": "xlzxyyb xlzx yb cb"
+    "pinyin": "xinlizixunyuyibao xinlizixun yibao canbao langxinxitong yuyue",
+    "initials": "xlzxyyb xlzx yb cb lxxt yy"
   },
   {
-    "title": "学生证补办",
+    "title": "学生证填写与补办说明",
     "category": "生活与证件专区",
     "url": "pages/life-idcard.html",
-    "desc": "研究生证填写与补办流程",
+    "desc": "研究生证填写、补办与注册章",
     "keywords": [
+      "学生证填写",
+      "补办说明",
       "学生证",
       "研究生证",
+      "填写",
       "补办",
-      "学生证补办"
+      "注册章",
+      "学生证填写与补办说明"
     ],
-    "pinyin": "xueshengzhengbuban xueshengzheng yanjiushengzheng buban",
-    "initials": "xszbb xsz yjsz bb"
+    "pinyin": "xueshengzhengtianxieyububanshuoming xueshengzhengtianxie bubanshuoming xueshengzheng yanjiushengzheng tianxie buban zhucezhang",
+    "initials": "xsztxybbsm xsztx bbsm xsz yjsz tx bb zcz"
   },
   {
     "title": "在读与成绩证明",
@@ -558,18 +594,6 @@
     ],
     "pinyin": "shixishenqingyuwaichubaobei shixishenqing waichubaobei shixi shehuishijian sifangxieyi",
     "initials": "sxsqywcbb sxsq wcbb sx shsj sfxy"
-  },
-  {
-    "title": "实习证明开具",
-    "category": "实习就业与毕业专区",
-    "url": "pages/career-proof.html",
-    "desc": "实习证明的申请与开具",
-    "keywords": [
-      "实习证明",
-      "实习证明开具"
-    ],
-    "pinyin": "shixizhengmingkaiju shixizhengming",
-    "initials": "sxzmkj sxzm"
   },
   {
     "title": "就业推荐与三方协议",

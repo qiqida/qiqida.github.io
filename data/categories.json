@@ -1,7 +1,7 @@
 {
   "freshman": {
     "title": "新生专区",
-    "desc": "报到、迎新、党团转接、入学教育、培养方案与导师双选",
+    "desc": "报到、迎新、党团转接、入学教育、培养方案、导师双选、实验室安全",
     "icon": "🧭",
     "page": "pages/freshman.html",
     "items": [
@@ -38,21 +38,21 @@
       {
         "name": "实验室安全考试",
         "type": "流程",
-        "desc": "实验室安全准入考试的入口与流程",
+        "desc": "实验室安全准入考试的参加范围、学习平台、考试时间与准入要求",
         "url": "pages/freshman-safety.html"
       }
     ]
   },
   "study": {
     "title": "在校学习专区",
-    "desc": "请假与考勤、选课退课、考试与成绩、学籍异动、毕业设计、学术资源",
+    "desc": "请假与考勤、选课退课、考试与成绩、学籍异动、毕业设计、学术资源、专利软著、一站式申请",
     "icon": "📚",
     "page": "pages/study.html",
     "items": [
       {
         "name": "请假与考勤",
         "type": "流程",
-        "desc": "线下请假条与线上出省报备两条线、天数与审批级别",
+        "desc": "线下请假条、线上全日制学生请假与出省报备，天数与审批级别",
         "url": "pages/study-leave.html"
       },
       {
@@ -101,7 +101,7 @@
   },
   "aid": {
     "title": "奖助专区",
-    "desc": "奖学金、助学金与助学贷款、困难认定、三助一辅岗位",
+    "desc": "奖学金、助学贷款、国家助学金、困难认定、三助一辅岗位",
     "icon": "💰",
     "page": "pages/aid.html",
     "items": [
@@ -112,22 +112,28 @@
         "url": "pages/aid-scholarship.html"
       },
       {
-        "name": "助学金与助学贷款",
+        "name": "助学贷款",
         "type": "流程",
-        "desc": "国家助学金与生源地信用助学贷款",
+        "desc": "生源地信用助学贷款的回执提交与缴费差额处理",
         "url": "pages/aid-loan.html"
       },
       {
-        "name": "家庭经济困难认定",
+        "name": "国家助学金",
         "type": "流程",
-        "desc": "四项佐证材料与提交要求",
-        "url": "pages/aid-hardship.html"
+        "desc": "国家助学金申请条件、四项佐证材料与提交要求",
+        "url": "pages/aid-grant.html"
       },
       {
         "name": "三助一辅岗位",
         "type": "流程",
         "desc": "助研、助教、助管岗位招聘",
         "url": "pages/aid-assistant.html"
+      },
+      {
+        "name": "家庭经济困难认定",
+        "type": "流程",
+        "desc": "2026-2027 学年秋季学期家庭经济困难学生认定：对象、材料、线上申报与纸质表提交",
+        "url": "pages/aid-hardship.html"
       }
     ]
   },
@@ -172,7 +178,7 @@
       {
         "name": "宿舍报修与退宿",
         "type": "流程",
-        "desc": "水电报修、退宿与校外住宿",
+        "desc": "水电报修、住宿调宿、退宿、校外住宿与住宿费退费",
         "url": "pages/life-dorm.html"
       },
       {
@@ -196,13 +202,13 @@
       {
         "name": "心理咨询与医保",
         "type": "流程",
-        "desc": "医保参保与心理咨询预约",
+        "desc": "医保参保与心理咨询线上预约",
         "url": "pages/life-medical.html"
       },
       {
-        "name": "学生证补办",
+        "name": "学生证填写与补办说明",
         "type": "流程",
-        "desc": "研究生证填写与补办流程",
+        "desc": "研究生证填写、补办与注册章",
         "url": "pages/life-idcard.html"
       },
       {
@@ -215,7 +221,7 @@
   },
   "career": {
     "title": "实习就业与毕业专区",
-    "desc": "实习与外出报备、实习证明、三方协议、升学出国、毕业与离校",
+    "desc": "实习与外出报备、三方协议、升学出国、毕业与离校",
     "icon": "🎓",
     "page": "pages/career.html",
     "items": [
@@ -224,12 +230,6 @@
         "type": "流程",
         "desc": "实习三张表与外出报备须知",
         "url": "pages/career-internship.html"
-      },
-      {
-        "name": "实习证明开具",
-        "type": "流程",
-        "desc": "实习证明的申请与开具",
-        "url": "pages/career-proof.html"
       },
       {
         "name": "就业推荐与三方协议",
